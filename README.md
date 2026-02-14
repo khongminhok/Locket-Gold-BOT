@@ -1,0 +1,2 @@
+# Locket-Gold-BOT
+BOT NÂNG LOCKET GOLD QUA USER
