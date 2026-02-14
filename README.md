@@ -151,7 +151,7 @@ graph TD
 ## ⚠️ Disclaimer
 
 > **This project is for EDUCATIONAL and RESEARCH purposes only.**  
-> The author is not responsible for any misuse of this software. By using this tool, you agree to take full responsibility for your actions. "Locket Widget" and "RevenueCat" are trademarks of their respective owners.
+> The author is not responsible for any misuse of this software. By using this tool, you agree to take full responsibility for your actions. "Locket Widget" and "Njzok" are trademarks of their respective owners.
 
 ---
 
